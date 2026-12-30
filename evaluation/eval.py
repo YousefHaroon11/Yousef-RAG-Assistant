@@ -4,7 +4,7 @@ from pydantic import BaseModel, Field
 from litellm import completion
 from dotenv import load_dotenv
 
-from test import TestQuestion, load_tests
+from evaluation.test import TestQuestion, load_tests
 from answer import answer_question, fetch_context
 
 
